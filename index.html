@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/favicon.png">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" as="style"
+        onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+    </noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>محمود نفادي | مطور واجهات أمامية</title>
+</head>
+
+<body>
+
+    <nav class="custom-navbar bg-white shadow-sm py-3 fixed-top">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <div class="d-flex align-items-center gap-3 brand-section">
+                <div class="fa-code-container">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <a href="#" class="name-nav text-decoration-none">
+                    محمود نفادي
+                </a>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+                <ul class="nav-links d-none d-lg-flex align-items-center gap-4 mb-0 list-unstyled">
+                    <li><a class="nav-link active" href="#hero-section">الرئيسية</a></li>
+                    <li><a class="nav-link" href="#about">عني</a></li>
+                    <li><a class="nav-link" href="#skills">المهارات</a></li>
+                    <li><a class="nav-link" href="#portfolio">الأعمال</a></li>
+                    <li><a class="nav-link" href="#experience">الخبرة</a></li>
+                    <li><a class="nav-link" href="#testimonials">التوصيات</a></li>
+                    <li><a class="nav-link" href="#contact">تواصل</a></li>
+                </ul>
+
+                <label class="theme-switch-wrapper" for="checkbox">
+                    <input type="checkbox" id="checkbox" class="d-none" />
+                    <div class="slider round">
+                        <i class="fa-solid fa-sun text-warning sun-icon"></i>
+                    </div>
+                </label>
+
+                <button class="btn d-lg-none border-0 p-0 fs-3 text-secondary" id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+        <!-- ================== Hero Section ================== -->
+        <section id="hero-section" class="hero-section">
+            <div class="container">
+                <div class="tag ">
+                    متاح للشغل الحر
+                </div>
+                <div class="row">
+                    <div class="d-flex col-lg-6 ">
+                        <div>
+                            <h1 class="text-secondary h4">مرحباً, أنا👋</h1>
+                            <h2 class="my-name">محمود نفادي</h2>
+                            <span class="tag-job"> <i class="fa-solid fa-code"></i>Frontend Developer</span>
+                            <div class="slogan">
+                                <h5 class="text-secondary">
+                                    بحول أفكارك لـ <span>تجارب رقمية مميزة.</span>متخصص في بناء مواقع وتطبيقات ويب حديثة
+                                    بأحدث
+                                    التقنيات.
+                                </h5>
+                            </div>
+                            <div class="btns">
+                                <button class="first-btn">
+                                    استكشف أعمالي <i class="fa-solid fa-arrow-left "></i>
+                                </button>
+                                <button class="sec-btn">
+                                    تواصل معي <i class="fa fa-paper-plane"></i>
+                                </button>
+                            </div>
+                            <div class="frameworks-container d-flex flex-wrap gap-3">
+                                <div class="framework-tag">
+                                    React <i class="fa-brands fa-react"></i>
+                                </div>
+                                <div class="framework-tag">
+                                    TypeScript <i class="devicon-typescript-plain"></i>
+                                </div>
+                                <div class="framework-tag">
+                                    Tailwind <i class="devicon-tailwindcss-original"></i>
+                                </div>
+                                <div class="framework-tag">
+                                    Next.js <i class="devicon-nextjs-plain"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex col-lg-6">
+                        <div class="hero-visual-element">
+                            <div class="rings-container">
+                                <div class="deco-ring ring-outer"></div>
+                                <div class="deco-ring ring-inner"></div>
+                            </div>
+
+                            <div class="profile-wrapper">
+                                <div class="profile-glow"></div>
+                                <div class="profile-gradient-border"></div>
+
+                                <div class="profile-image">
+                                    <img src="assets/hero-section-img-BKIkSNpb.png"
+                                        alt="محمود نفادي - مطور واجهات أمامية" />
+                                </div>
+
+                                <div class="floating-badge badge-react">
+                                    <i class="fa-brands fa-react" style="color: #61DAFB;"></i>
+                                </div>
+                                <div class="floating-badge badge-vue">
+                                    <i class="fa-brands fa-vuejs" style="color: #4FC08D;"></i>
+                                </div>
+                                <div class="floating-badge badge-figma">
+                                    <i class="fa-brands fa-figma" style="color: #F24E1E;"></i>
+                                </div>
+                                <div class="floating-badge badge-code">
+                                    <i class="fa-solid fa-code" style="color: var(--color-primary);"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-text">اكتشف المزيد</span>
+                <div class="badge-scroll"></div>
+            </div>
+        </section>
+
+        <!-- ================== About Section ================== -->
+        <section id="about" class="bg-body">
+            <div class="container">
+                <div class="header">
+                    <span>من انا</span>
+                    <h1>عن <span>محمود نفادي</span></h1>
+                    <div class="line"></div>
+                </div>
+                <div class="row">
+                    <div class="d-flex col-6 right-bio">
+                        <div>
+                            <div>
+                                <h3>بحب أحول الأفكار <span>لواقع رقمي</span></h3>
+                                <p>مطور واجهات أمامية بخبرة +8 سنوات في بناء تطبيقات ويب حديثة وتصميم تجارب مستخدم
+                                    استثنائية.
+                                </p>
+                                <p>بشتغل بأحدث التقنيات زي React و Next.js و TypeScript عشان أقدم حلول عالية الجودة
+                                    وتعدي
+                                    التوقعات.</p>
+                            </div>
+                            <div class="d-flex flex-wrap gap-3">
+                                <div class="info">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    حاسبات ومعلومات
+                                </div>
+                                <div class="info">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                    +50 مشروع
+                                </div>
+                                <div class="info">
+                                    <i class="fa-solid fa-users"></i>
+                                    +35 عميل سعيد
+                                </div>
+                            </div>
+                            <div class="what-service">
+                                <h4>ما اقدمه <i class="fa-solid fa-rocket"></i></h4>
+                                <div class="services">
+                                    <div class="srv-1 srvs">
+                                        تطوير تطبيقات ويب متكاملة بـ React & Next.js
+                                    </div>
+                                    <div class="srv-2 srvs">
+                                        تصميم واجهات مستخدم حديثة وجذابة
+                                    </div>
+                                    <div class="srv-3 srvs">
+                                        تحسين الأداء وسرعة التحميل
+                                    </div>
+                                    <div class="srv-4 srvs">
+                                        تطوير مواقع متوافقة مع جميع الأجهزة
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6 about-left-side">
+                        <div class="code-terminal">
+                            <div class="terminal-header">
+                                <div class="mac-dot dot-red"></div>
+                                <div class="mac-dot dot-yellow"></div>
+                                <div class="mac-dot dot-green"></div>
+                                <span class="file-name">mahmoud.js</span>
+                            </div>
+                            <div class="terminal-body" dir="ltr">
+                                <p class="code-comment">// من أنا باختصار</p>
+                                <p class="mt-3">
+                                    <span class="kw-purple">const</span> <span class="kw-blue">mahmoud</span> = {
+                                </p>
+                                <p class="ml-4">
+                                    <span class="kw-green">name</span>: <span class="kw-yellow">"محمود نفادي"</span>,
+                                </p>
+                                <p class="ml-4">
+                                    <span class="kw-green">title</span>: <span class="kw-yellow">"Frontend
+                                        Developer"</span>,
+                                </p>
+                                <p class="ml-4">
+                                    <span class="kw-green">experience</span>: <span class="kw-orange">8</span> + <span
+                                        class="kw-yellow">" years"</span>,
+                                </p>
+                                <p class="ml-4">
+                                    <span class="kw-green">location</span>: <span class="kw-yellow">"Cairo, Egypt
+                                        🇪🇬"</span>,
+                                </p>
+                                <p class="ml-4">
+                                    <span class="kw-green">skills</span>: [
+                                </p>
+                                <p class="ml-8">
+                                    <span class="kw-yellow">"React"</span>, <span class="kw-yellow">"Next.js"</span>,
+                                </p>
+                                <p class="ml-8">
+                                    <span class="kw-yellow">"TypeScript"</span>, <span
+                                        class="kw-yellow">"Tailwind"</span>
+                                </p>
+                                <p class="ml-4">],</p>
+                                <p class="ml-4">
+                                    <span class="kw-green">passion</span>: <span class="kw-yellow">"Creating
+                                        pixel-perfect UIs"</span>,
+                                </p>
+                                <p class="ml-4">
+                                    <span class="kw-green">available</span>: <span class="kw-blue">true</span>,
+                                </p>
+                                <p class="ml-4">
+                                    <span class="kw-green">hireable</span>: <span class="kw-blue">true</span>
+                                </p>
+                                <p>};</p>
+                                <p class="mt-4">
+                                    <span class="kw-purple">export default</span> <span class="kw-blue">mahmoud</span>;
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="quick-stats">
+                            <div class="stat-box hover-primary">
+                                <div class="stat-num color-primary">50+</div>
+                                <div class="stat-label">مشروع</div>
+                            </div>
+                            <div class="stat-box hover-secondary">
+                                <div class="stat-num color-secondary">8+</div>
+                                <div class="stat-label">سنوات</div>
+                            </div>
+                            <div class="stat-box hover-accent">
+                                <div class="stat-num color-accent">35+</div>
+                                <div class="stat-label">عميل</div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-grid">
+                            <a href="#" class="social-link hover-github" aria-label="GitHub"><i
+                                    class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-link hover-linkedin" aria-label="LinkedIn"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link hover-twitter" aria-label="Twitter"><i
+                                    class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="social-link hover-dribbble" aria-label="Dribbble"><i
+                                    class="fa-brands fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================== Skills Section ================== -->
+        <section id="skills" class="section-padding bg-light-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">ما أتقنه</span>
+                    <h2 class="main-title">المهارات و<span>التقنيات</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="skill-card hover-primary">
+                            <div class="skill-header">
+                                <h3>React.js</h3>
+                                <i class="fa-brands fa-react color-primary fs-1"></i>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill bg-gradient-primary" style="width: 95%;"></div>
+                            </div>
+                            <p class="text-muted">خبرة متقدمة في بناء تطبيقات React معقدة</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="skill-card hover-secondary">
+                            <div class="skill-header">
+                                <h3>Next.js</h3>
+                                <i class="devicon-nextjs-plain color-secondary fs-1"></i>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill bg-gradient-secondary" style="width: 90%;"></div>
+                            </div>
+                            <p class="text-muted">تطوير تطبيقات SSR وSSG متقدمة</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="skill-card hover-accent">
+                            <div class="skill-header">
+                                <h3>TypeScript</h3>
+                                <i class="devicon-typescript-plain color-accent fs-1"></i>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill bg-gradient-accent" style="width: 88%;"></div>
+                            </div>
+                            <p class="text-muted">كتابة كود آمن ومنظم بشكل احترافي</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="skill-card hover-primary">
+                            <div class="skill-header">
+                                <h3>Tailwind CSS</h3>
+                                <i class="devicon-tailwindcss-plain color-primary fs-1"></i>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill bg-gradient-primary" style="width: 97%;"></div>
+                            </div>
+                            <p class="text-muted">تصميم واجهات حديثة بسرعة عالية</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="skill-card hover-secondary">
+                            <div class="skill-header">
+                                <h3>Node.js</h3>
+                                <i class="fa-brands fa-node-js color-secondary fs-1"></i>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill bg-gradient-secondary" style="width: 85%;"></div>
+                            </div>
+                            <p class="text-muted">بناء APIs وخدمات الخلفية</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="skill-card hover-accent">
+                            <div class="skill-header">
+                                <h3>Figma</h3>
+                                <i class="fa-brands fa-figma color-accent fs-1"></i>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill bg-gradient-accent" style="width: 92%;"></div>
+                            </div>
+                            <p class="text-muted">تصميم واجهات احترافية ونماذج تفاعلية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 mt-4">
+                    <div class="col-6 col-md-3">
+                        <div class="mini-skill-card">
+                            <i class="fa-brands fa-html5 text-warning fs-1 mb-2"></i>
+                            <p class="fw-bold mb-0">HTML5</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="mini-skill-card">
+                            <i class="fa-brands fa-css3-alt text-primary fs-1 mb-2"></i>
+                            <p class="fw-bold mb-0">CSS3</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="mini-skill-card">
+                            <i class="fa-brands fa-js text-warning fs-1 mb-2"></i>
+                            <p class="fw-bold mb-0">JavaScript</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="mini-skill-card">
+                            <i class="fa-brands fa-git-alt text-danger fs-1 mb-2"></i>
+                            <p class="fw-bold mb-0">Git</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================== Portfolio Section ================== -->
+        <section id="portfolio" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">أعمالي</span>
+                    <h2 class="main-title">معرض <span>المشاريع</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="portfolio-filters text-center mb-5">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="web">مواقع الويب</button>
+                    <button class="filter-btn" data-filter="app">التطبيقات</button>
+                    <button class="filter-btn" data-filter="design">التصميم</button>
+                    <button class="filter-btn" data-filter="ecommerce">التجارة الإلكترونية</button>
+                </div>
+
+                <div class="row g-4" id="portfolio-grid">
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="web">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-1-BqicZ04C.webp" alt="Project 1">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-primary-light text-primary">موقع ويب</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-github"></i></a>
+                                    </div>
+                                </div>
+                                <h3>متجر إلكتروني متكامل</h3>
+                                <p class="text-muted">منصة تجارة إلكترونية حديثة مع نظام دفع آمن.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Node.js</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="app">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-2-D0_acfF_.webp" alt="Project 2">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-secondary-light text-secondary">تطبيق</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-github"></i></a>
+                                    </div>
+                                </div>
+                                <h3>تطبيق إدارة المهام</h3>
+                                <p class="text-muted">تطبيق ويب تفاعلي لإدارة المهام والتعاون.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">Vue.js</span>
+                                    <span class="tech-tag">Firebase</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="design">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-3-uJsBXCgl.webp" alt="Project 3">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-accent-light text-accent">تصميم</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-figma"></i></a>
+                                    </div>
+                                </div>
+                                <h3>موقع شخصي إبداعي</h3>
+                                <p class="text-muted">تصميم موقع شخصي بأسلوب عصري وجريء.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">Figma</span>
+                                    <span class="tech-tag">UI/UX</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="web">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-4-Czusdp5K.webp" alt="Project 4">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-primary-light text-primary">موقع ويب</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-github"></i></a>
+                                    </div>
+                                </div>
+                                <h3>موقع شركة استشارية</h3>
+                                <p class="text-muted">موقع احترافي لشركة استشارات مع نظام حجز المواعيد</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">Next.js</span>
+                                    <span class="tech-tag">TypeScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="app">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-5-ChqqtI-W.webp" alt="Project 5">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-secondary-light text-secondary">تطبيق</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-github"></i></a>
+                                    </div>
+                                </div>
+                                <h3>لوحة تحليلات اجتماعية</h3>
+                                <p class="text-muted">منصة تحليل وإدارة حسابات التواصل الاجتماعي</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Chart.js</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="ecommerce">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-6-C9bxzsei.webp" alt="Project 6">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-accent-light text-accent">تجارة</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-figma"></i></a>
+                                    </div>
+                                </div>
+                                <h3>متجر أزياء فاخر</h3>
+                                <p class="text-muted">منصة تسوق راقية للأزياء مع تجربة مستخدم استثنائية</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">Next.js</span>
+                                    <span class="tech-tag">Stripe</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="web">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-7-BXDNVwGk.webp" alt="Project 7">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-primary-light text-primary">موقع ويب</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-github"></i></a>
+                                    </div>
+                                </div>
+                                <h3>موقع مطعم وتوصيل</h3>
+                                <p class="text-muted">منصة طلب طعام مع نظام توصيل وتتبع الطلبات</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Express</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="app">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-8-BnHB_F_a.webp" alt="Project 8">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-secondary-light text-secondary">تطبيق</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-github"></i></a>
+                                    </div>
+                                </div>
+                                <h3>تطبيق لياقة بدنية</h3>
+                                <p class="text-muted">تطبيق متكامل لتتبع التمارين والتغذية والتقدم</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">React Native</span>
+                                    <span class="tech-tag">Redux</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 portfolio-item" data-category="design">
+                        <div class="portfolio-card">
+                            <div class="portfolio-img-box">
+                                <img src="assets/portfolio-9-Q6q-wpwU.webp" alt="Project 9">
+                                <div class="portfolio-overlay"></div>
+                            </div>
+                            <div class="portfolio-content">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge-custom bg-accent-light text-accent">تصميم</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="action-btn"><i class="fa-solid fa-eye"></i></a>
+                                        <a href="#" class="action-btn"><i class="fa-brands fa-figma"></i></a>
+                                    </div>
+                                </div>
+                                <h3>تصميم تطبيق جوال</h3>
+                                <p class="text-muted">تصميم UI/UX كامل لتطبيق جوال متعدد الوظائف</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">Figma</span>
+                                    <span class="tech-tag">Adobe XD</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5">
+                    <button class="first-btn mx-auto">
+                        <i class="fa-solid fa-rocket me-2"></i> لنبدأ مشروعك القادم
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================== Experience & Timeline ================== -->
+        <section id="experience" class="experience-section section-padding bg-light-alt">
+            <div class="container mx-auto">
+                <div class="section-header">
+                    <span class="sub-title">مسيرتي المهنية</span>
+                    <h2 class="main-title">الخبرة <span>العملية</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="timeline-wrapper">
+                    <div class="timeline-center-line"></div>
+                    <div class="timeline-row">
+                        <div class="timeline-half right-half">
+                            <div class="timeline-card card-right hover-border-primary">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="badge-custom bg-primary-light ">2022 - الآن</span>
+                                    <i class="fa-solid fa-briefcase fs-3"></i>
+                                </div>
+                                <h3 class="fw-bold fs-4 mb-2">مطور واجهات أمامية أول</h3>
+                                <p class="fw-bold fs-6 mb-3 text-timeline ">شركة التقنية المتقدمة</p>
+                                <p class="text-muted mb-4">قيادة فريق من 5 مطورين في بناء تطبيقات ويب معقدة باستخدام
+                                    React و Next.js. تحسين أداء التطبيقات بنسبة 40% وتطوير نظام تصميم شامل.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Next.js</span>
+                                    <span class="tech-tag">TypeScript</span>
+                                    <span class="tech-tag">Team Lead</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-center-dot"></div>
+                        <div class="timeline-half left-half empty-half"></div>
+                    </div>
+
+                    <div class="timeline-row">
+                        <div class="timeline-half right-half empty-half"></div>
+                        <div class="timeline-center-dot"></div>
+                        <div class="timeline-half left-half">
+                            <div class="timeline-card card-left hover-border-secondary">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <i class="fa-solid fa-laptop-code fs-3 "></i>
+                                    <span class="badge-custom bg-secondary-light ">2020 - 2022</span>
+                                </div>
+                                <h3 class="fw-bold fs-4 mb-2">مطور Full Stack</h3>
+                                <p class="text-timeline fw-bold fs-6 mb-3">استوديو الإبداع الرقمي</p>
+                                <p class="text-muted mb-4">تطوير أكثر من 25 موقع ويب وتطبيق للعملاء. العمل على مشاريع
+                                    متنوعة من التجارة الإلكترونية إلى المنصات التعليمية باستخدام MERN Stack.</p>
+                                <div class="d-flex flex-wrap gap-2 justify-content-end">
+                                    <span class="tech-tag">MongoDB</span>
+                                    <span class="tech-tag">Express</span>
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Node.js</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-row">
+                        <div class="timeline-half right-half">
+                            <div class="timeline-card card-right hover-border-accent">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="badge-custom bg-accent-light text-accent">2019 - 2020</span>
+                                    <i class="fa-solid fa-code fs-3 text-accent"></i>
+                                </div>
+                                <h3 class="fw-bold fs-4 mb-2">مطور واجهات أمامية</h3>
+                                <p class="text-timeline fw-bold fs-6 mb-3">وكالة التسويق الرقمي</p>
+                                <p class="text-muted mb-4">تطوير واجهات مستخدم تفاعلية ومتجاوبة لحملات تسويقية متعددة.
+                                    التعاون مع فريق التصميم لتحويل النماذج إلى تطبيقات عملية.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-tag">HTML/CSS</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">jQuery</span>
+                                    <span class="tech-tag">Bootstrap</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-center-dot"></div>
+                        <div class="timeline-half left-half empty-half"></div>
+                    </div>
+
+                    <div class="timeline-row">
+                        <div class="timeline-half right-half empty-half"></div>
+                        <div class="timeline-center-dot"></div>
+                        <div class="timeline-half left-half">
+                            <div class="timeline-card card-left hover-border-primary">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <i class="fa-solid fa-graduation-cap fs-3  "></i>
+                                    <span class="badge-custom bg-primary-light  ">2018 - 2019</span>
+                                </div>
+                                <h3 class="fw-bold fs-4 mb-2">متدرب تطوير ويب</h3>
+                                <p class=" text-timeline fw-bold fs-6 mb-3">شركة البرمجيات الذكية</p>
+                                <p class="text-muted mb-4">برنامج تدريبي مكثف لمدة عام في تطوير الويب. تعلم أساسيات
+                                    البرمجة وأفضل الممارسات والعمل على مشاريع حقيقية تحت إشراف مطورين محترفين.</p>
+                                <div class="d-flex flex-wrap gap-2 justify-content-end">
+                                    <span class="tech-tag">Git</span>
+                                    <span class="tech-tag">APIs</span>
+                                    <span class="tech-tag">Responsive Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-cards-row">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-gradient-accent">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="feature-title">الابتكار</h3>
+                        <p class="feature-desc">
+                            دائماً أبحث عن طرق جديدة<br />لحل المشاكل التقنية
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon bg-gradient-secondary">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h3 class="feature-title">فرق العمل</h3>
+                        <p class="feature-desc">
+                            خبرة في العمل مع فرق متعددة<br />التخصصات والثقافات
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon bg-gradient-primary">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3 class="feature-title">شهادات معتمدة</h3>
+                        <p class="feature-desc">
+                            AWS Certified Developer<br />Google UX Design Professional
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================== Testimonials Section ================== -->
+        <section id="testimonials" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="sub-title text-accent">آراء العملاء</span>
+                    <h2 class="main-title">ماذا يقول <span class="text-primary">العملاء</span></h2>
+                    <div class="header-line bg-gradient-primary"></div>
+                </div>
+
+                <div class="carousel-container relative">
+                    <button class="carousel-control next-control"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-control prev-control"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="carousel-viewport overflow-hidden">
+                        <div class="carousel-track" id="testi-track">
+                            <div class="testi-slide">
+                                <div class="testi-card hover-border-accent">
+                                    <div class="d-flex align-items-center gap-3 mb-4">
+                                        <img src="assets/avatar-1-BQH9KX0X.webp" alt="أحمد السعيد"
+                                            class="testi-avatar border-accent">
+                                        <div>
+                                            <h4 class="fw-bold fs-5 mb-1 text-dark">أحمد السعيد</h4>
+                                            <p class="text-muted small mb-0">مدير شركة التقنية الحديثة</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-warning mb-3 fs-6">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-muted">"شغل أحمد معانا كان حاجة تانية خالص. قدم حلول مبتكرة لكل
+                                        المشاكل اللي واجهتنا. الموقع اللي عمله عدى كل توقعاتنا في التصميم والأداء."</p>
+                                </div>
+                            </div>
+
+                            <div class="testi-slide">
+                                <div class="testi-card hover-border-primary">
+                                    <div class="d-flex align-items-center gap-3 mb-4">
+                                        <img src="assets/avatar-2-CyFiVXIH.webp" alt="سيف أسامة"
+                                            class="testi-avatar border-primary">
+                                        <div>
+                                            <h4 class="fw-bold fs-5 mb-1 text-dark">سيف أسامة</h4>
+                                            <p class="text-muted small mb-0">ميديا باير</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-warning mb-3 fs-6">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-muted">"المتجر بتاعنا بقى محترف ومريح جداً في الاستخدام. مبيعاتنا
+                                        زادت 60% في أول شهر. شكراً يا أحمد على المجهود الجبار!"</p>
+                                </div>
+                            </div>
+
+                            <div class="testi-slide">
+                                <div class="testi-card hover-border-secondary">
+                                    <div class="d-flex align-items-center gap-3 mb-4">
+                                        <img src="assets/avatar-3-CmoFRkys.webp" alt="خالد صلاح"
+                                            class="testi-avatar border-secondary">
+                                        <div>
+                                            <h4 class="fw-bold fs-5 mb-1 text-dark">خالد صلاح</h4>
+                                            <p class="text-muted small mb-0">مدير تطوير الأعمال</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-warning mb-3 fs-6">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-muted">"شغل محترفين بجد ومواعيد مظبوطة. التطبيق اللي عمله لنا شغال زي
+                                        الفل على كل الأجهزة. بننصح بيه جداً لأي مشروع."</p>
+                                </div>
+                            </div>
+
+                            <div class="testi-slide">
+                                <div class="testi-card hover-border-accent">
+                                    <div class="d-flex align-items-center gap-3 mb-4">
+                                        <img src="assets/avatar-4-CI2X8fvY.webp" alt="أحمد الرفاعي"
+                                            class="testi-avatar border-accent">
+                                        <div>
+                                            <h4 class="fw-bold fs-5 mb-1 text-dark">أحمد الرفاعي</h4>
+                                            <p class="text-muted small mb-0">جرافيك ديزاينر</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-warning mb-3 fs-6">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-muted">"تجربة ممتازة من الأول للآخر. أحمد سمع طلباتنا كويس وقدم أفكار
+                                        برة الصندوق. الموقع الجديد عجب العملاء جداً."</p>
+                                </div>
+                            </div>
+
+                            <div class="testi-slide">
+                                <div class="testi-card hover-border-primary">
+                                    <div class="d-flex align-items-center gap-3 mb-4">
+                                        <img src="assets/avatar-5-BF_5vAuR.webp" alt="عمر عادل"
+                                            class="testi-avatar border-primary">
+                                        <div>
+                                            <h4 class="fw-bold fs-5 mb-1 text-dark">عمر عادل</h4>
+                                            <p class="text-muted small mb-0">مؤسس شركة ناشئة</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-warning mb-3 fs-6">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-muted">"أحمد ساعدنا نحول الفكرة لواقع. الـ MVP اللي عمله كان ممتاز
+                                        عشان نجذب مستثمرين. شطارة تقنية وإبداع ملوش حل."</p>
+                                </div>
+                            </div>
+
+                            <div class="testi-slide">
+                                <div class="testi-card hover-border-secondary">
+                                    <div class="d-flex align-items-center gap-3 mb-4">
+                                        <img src="assets/avatar-6-IIG--UcM.webp" alt="كريم ياسر"
+                                            class="testi-avatar border-secondary">
+                                        <div>
+                                            <h4 class="fw-bold fs-5 mb-1 text-dark">كريم ياسر</h4>
+                                            <p class="text-muted small mb-0">دكتور صيدلي</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-warning mb-3 fs-6">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-muted">"الشغل مع أحمد كان مريح ومنظم جداً. دايماً بيبعت تحديثات وبيرد
+                                        بسرعة على أي تعديل. النتيجة النهائية أحسن من اللي كنا متخيلينه."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-dots">
+                        <span class="testi-dot active" data-index="0"></span>
+                        <span class="testi-dot" data-index="1"></span>
+                        <span class="testi-dot" data-index="2"></span>
+                        <span class="testi-dot" data-index="3"></span>
+                    </div>
+                </div>
+
+                <div class="cta-banner">
+                    <div class="cta-banner-inner">
+                        <h3 class="fw-bold fs-2 mb-3 text-dark">جاهز تبدأ مشروعك؟</h3>
+                        <p class="text-muted fs-5 mb-5">يلا نشتغل سوا عشان نحول أفكارك لواقع مبهر</p>
+                        <div class="d-flex justify-content-center flex-wrap gap-4">
+                            <a href="#portfolio" class="cta-btn-outline">شاهد المزيد من الأعمال</a>
+                            <a href="#contact" class="cta-btn-solid">تواصل معي الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================== Statistics Section ================== -->
+        <section class="section-Stat">
+            <div class="container">
+                <div class="row g-4 text-center">
+                    <div class="col-6 col-md-3">
+                        <div class="stat-icon-box bg-gradient-primary mx-auto mb-3"><i
+                                class="fa-solid fa-project-diagram"></i></div>
+                        <h2 class="stat-number color-primary">50+</h2>
+                        <p class="text-muted">مشروع مكتمل</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-icon-box bg-gradient-secondary mx-auto mb-3"><i class="fa-solid fa-users"></i>
+                        </div>
+                        <h2 class="stat-number color-secondary">35+</h2>
+                        <p class="text-muted">عميل سعيد</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-icon-box bg-gradient-accent mx-auto mb-3"><i class="fa-solid fa-clock"></i>
+                        </div>
+                        <h2 class="stat-number color-accent">8+</h2>
+                        <p class="text-muted">سنوات خبرة</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-icon-box bg-gradient-primary mx-auto mb-3"><i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <h2 class="stat-number color-primary">12+</h2>
+                        <p class="text-muted">جائزة وتقدير</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================== Contact Section ================== -->
+        <section id="contact" class="section-padding relative overflow-hidden">
+            <div class="contact-bg-glow"></div>
+
+            <div class="container relative z-10">
+                <div class="section-header text-center mb-5">
+                    <span class="sub-title">تواصل معي</span>
+                    <h2 class="main-title">يلا نبدأ <span>مشروعك</span></h2>
+                    <div class="header-line bg-gradient-primary"></div>
+                    <p class="text-muted mt-3 fs-5">عندك فكرة مشروع؟ تعالى نتكلم ونحولها لواقع</p>
+                </div>
+
+                <div class="row g-5">
+                    <div class="col-12 col-lg-6">
+                        <div class="d-flex flex-column gap-4">
+                            <a href="mailto:ahmed@example.com" class="contact-info-card hover-primary">
+                                <div class="icon-box bg-gradient-primary"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h3 class="text-muted fs-6 mb-1 fw-bold">البريد الإلكتروني</h3>
+                                    <p class="fw-bold fs-5 mb-0 text-dark" dir="ltr">ahmed@example.com</p>
+                                    <p class="text-muted small mt-1 mb-0">جاهز للرد خلال 24 ساعة</p>
+                                </div>
+                            </a>
+                            <a href="tel:+201012345678" class="contact-info-card hover-secondary">
+                                <div class="icon-box bg-gradient-secondary"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h3 class="text-muted fs-6 mb-1 fw-bold">رقم الهاتف</h3>
+                                    <p class="fw-bold fs-5 mb-0 text-dark" dir="ltr">+20 10 1234 5678</p>
+                                    <p class="text-muted small mt-1 mb-0">متاح من 9 صباحاً - 5 مساءً</p>
+                                </div>
+                            </a>
+                            <div class="contact-info-card hover-accent">
+                                <div class="icon-box bg-gradient-accent"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h3 class="text-muted fs-6 mb-1 fw-bold">الموقع</h3>
+                                    <p class="fw-bold fs-5 mb-0 text-dark">القاهرة، مصر</p>
+                                    <p class="text-muted small mt-1 mb-0">متاح للعمل عن بعد</p>
+                                </div>
+                            </div>
+
+                            <div class="gradient-border-box">
+                                <div class="gradient-border-inner text-center">
+                                    <h3 class="fw-bold fs-4 mb-4 text-dark">تابعني على</h3>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a href="#" class="social-icon-box hover-github" aria-label="GitHub"><i
+                                                class="fa-brands fa-github"></i></a>
+                                        <a href="#" class="social-icon-box hover-linkedin" aria-label="LinkedIn"><i
+                                                class="fa-brands fa-linkedin-in"></i></a>
+                                        <a href="#" class="social-icon-box hover-twitter" aria-label="Twitter"><i
+                                                class="fa-brands fa-twitter"></i></a>
+                                        <a href="#" class="social-icon-box hover-dribbble" aria-label="Dribbble"><i
+                                                class="fa-brands fa-dribbble"></i></a>
+                                        <a href="#" class="social-icon-box hover-dribbble" aria-label="Dribbble"><i
+                                                class="fa-brands fa-behance"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <div class="contact-form-wrapper">
+                            <form class="d-flex flex-column gap-4">
+                                <div>
+                                    <label class="form-label fw-bold fs-6 mb-2">الاسم الكامل</label>
+                                    <input type="text" class="custom-input" placeholder="أدخل اسمك الكامل" required>
+                                </div>
+                                <div>
+                                    <label class="form-label fw-bold fs-6 mb-2">البريد الإلكتروني</label>
+                                    <input type="email" class="custom-input" placeholder="example@email.com" required>
+                                </div>
+                                <div>
+                                    <label class="form-label fw-bold fs-6 mb-2">رقم الهاتف</label>
+                                    <input type="tel" class="custom-input" placeholder="+20 10 XXXX XXXX" dir="ltr"
+                                        style="text-align: right;">
+                                </div>
+                                <div>
+                                    <label class="form-label fw-bold fs-6 mb-2">نوع المشروع</label>
+                                    <div class="custom-select-container">
+                                        <select class="custom-input custom-select-el" required>
+                                            <option value="" disabled selected hidden>اختر نوع المشروع</option>
+                                            <option value="web">موقع ويب</option>
+                                            <option value="app">تطبيق ويب</option>
+                                            <option value="mobile">تطبيق جوال</option>
+                                            <option value="ui">تصميم UI/UX</option>
+                                        </select>
+                                        <i class="fa-solid fa-chevron-down select-icon"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="form-label fw-bold fs-6 mb-2">الميزانية المتوقعة</label>
+                                    <div class="custom-select-container">
+                                        <select class="custom-input custom-select-el" required>
+                                            <option value="" disabled selected hidden>اختر الميزانية</option>
+                                            <option value="1">أقل من 20,000 جنيه</option>
+                                            <option value="2">20,000 - 50,000 جنيه</option>
+                                            <option value="3">50,000 - 100,000 جنيه</option>
+                                            <option value="4">أكثر من 100,000 جنيه</option>
+                                        </select>
+                                        <i class="fa-solid fa-chevron-down select-icon"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="form-label fw-bold fs-6 mb-2">تفاصيل المشروع</label>
+                                    <textarea class="custom-input resize-none" rows="5"
+                                        placeholder="احكيلي تفاصيل مشروعك..." required></textarea>
+                                </div>
+
+                                <button type="submit" class="submit-btn mt-2">
+                                    <i class="fa-solid fa-paper-plane me-2"></i> ابعت الرسالة
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- ================== Footer ================== -->
+    <footer id="footer" class="main-footer">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-12 col-lg-6">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="fa-code-container"><i class="fa-solid fa-code"></i></div>
+                        <span class="name-nav">أحمد حسن</span>
+                    </div>
+                    <p class="text-muted footer-bio mb-4">أؤمن بأن البرمجة فن. هدفي مش بس كتابة كود، بل خلق تجربة مستخدم
+                        سلسة بتسيب أثر. بدمج التصميم الجمالي مع الأداء القوي عشان أقدم منتج نهائي متكامل.</p>
+
+                    <a href="#" class="cv-download-card">
+                        <div class="cv-icon bg-primary-light text-primary">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                        </div>
+                        <div class="cv-text flex-grow-1">
+                            <span class="d-block text-muted small mb-1">تعرف على خبراتي</span>
+                            <span class="d-block fw-bold text-dark fs-5">حمل السيرة الذاتية (CV)</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-left cv-arrow text-muted"></i>
+                    </a>
+
+                    <div class="current-status d-flex align-items-center gap-2 mt-4">
+                        <span class="status-dot-wrapper">
+                            <span class="status-dot-ping bg-success"></span>
+                            <span class="status-dot bg-success"></span>
+                        </span>
+                        <p class="text-muted small mb-0">أعمل حالياً على: <span
+                                class="fw-bold text-dark border-bottom-success">مشروع SaaS لإدارة الفريق</span></p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="fw-bold mb-4 text-dark fs-5">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero-section">الرئيسية</a></li>
+                        <li><a href="#about">عني</a></li>
+                        <li><a href="#portfolio">الأعمال</a></li>
+                        <li><a href="#experience">الخبرة</a></li>
+                        <li><a href="#testimonials">التوصيات</a></li>
+                        <li><a href="#contact">تواصل</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="fw-bold mb-4 text-dark fs-5">الخدمات</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">تطوير الويب</a></li>
+                        <li><a href="#">تطوير التطبيقات</a></li>
+                        <li><a href="#">تصميم UI/UX</a></li>
+                        <li><a href="#">الاستشارات التقنية</a></li>
+                        <li><a href="#">تحسين الأداء</a></li>
+                        <li><a href="#">الصيانة والدعم</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+                    <p class="text-muted mb-0 text-start fs-6">&copy; 2025 أحمد حسن. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scroll-to-top" class="scroll-to-top-btn" aria-label="العودة للأعلى" type="button">
+        <i class="fa-solid fa-rocket"></i>
+    </button>
+
+
+
+    <!-- ================== Settings Sidebar ================== -->
+
+    <button id="settings-toggle" class="settings-toggle-btn" aria-label="تخصيص المظهر">
+        <i class="fa-solid fa-gear"></i>
+    </button>
+
+    <div id="settings-sidebar" class="settings-sidebar">
+        <div class="settings-header">
+            <h3 class="fw-bold fs-5 mb-0 d-flex align-items-center gap-2">
+                <i class="fa-solid fa-sliders text-primary"></i> تخصيص المظهر
+            </h3>
+            <button id="close-settings" class="close-settings-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="settings-body">
+
+            <div class="settings-section">
+                <h4 class="settings-section-title"><i class="fa-solid fa-font"></i> نوع الخط</h4>
+                <div class="font-options">
+                    <button class="font-option-card" data-font="alexandria">
+                        <span class="font-name" style="font-family: 'Alexandria', sans-serif;">Alexandria</span>
+                        <span class="font-desc">Alexandria</span>
+                        <i class="fa-solid fa-circle-check check-icon"></i>
+                    </button>
+
+                    <button class="font-option-card active" data-font="Tajawal, sans-serif">
+                        <span class="font-name" style="font-family: 'Tajawal', sans-serif;">Tajawal</span>
+                        <span class="font-desc">الخط الافتراضي</span>
+                        <i class="fa-solid fa-circle-check check-icon"></i>
+                    </button>
+
+                    <button class="font-option-card" data-font="Cairo, sans-serif">
+                        <span class="font-name" style="font-family: 'Cairo', sans-serif;">Cairo</span>
+                        <span class="font-desc">Cairo</span>
+                        <i class="fa-solid fa-circle-check check-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <hr class="settings-divider">
+
+            <div class="settings-section">
+                <h4 class="settings-section-title"><i class="fa-solid fa-palette"></i> لون الثيم</h4>
+                <div class="color-options">
+                    <button class="color-btn" data-color="blue"
+                        style="background: linear-gradient(135deg, #3b82f6, #0ea5e9);"></button>
+                    <button class="color-btn" data-color="green"
+                        style="background: linear-gradient(135deg, #10b981, #22c55e);"></button>
+                    <button class="color-btn" data-color="pink"
+                        style="background: linear-gradient(135deg, #ec4899, #f43f5e);"></button>
+                    <button class="color-btn active" data-color="purple"
+                        style="background: linear-gradient(135deg, #8b5cf6, #6366f1);"></button>
+                    <button class="color-btn" data-color="orange"
+                        style="background: linear-gradient(135deg, #f97316, #f59e0b);"></button>
+                    <button class="color-btn" data-color="red"
+                        style="background: linear-gradient(135deg, #ef4444, #dc2626);"></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="settings-footer">
+            <button id="reset-settings" class="reset-settings-btn">
+                <i class="fa-solid fa-rotate-right"></i> إعادة الضبط
+            </button>
+        </div>
+    </div>
+    <div id="settings-overlay" class="settings-overlay"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
