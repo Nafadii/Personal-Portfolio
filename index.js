@@ -37,18 +37,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const navLinks = document.querySelector('.nav-links');
+    const navItemsList = document.querySelectorAll('.nav-links .nav-link');
 
     if (mobileMenuBtn && navLinks) {
-        mobileMenuBtn.addEventListener('click', () => {
+
+        function toggleMobileMenu() {
             navLinks.classList.toggle('active');
             const icon = mobileMenuBtn.querySelector('i');
+
             if (navLinks.classList.contains('active')) {
                 icon.classList.remove('fa-bars');
-                icon.classList.add('fa-times');
+                icon.classList.add('fa-xmark');
             } else {
-                icon.classList.remove('fa-times');
+                icon.classList.remove('fa-xmark');
                 icon.classList.add('fa-bars');
             }
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        navItemsList.forEach(item => {
+            item.addEventListener('click', () => {
+                if (navLinks.classList.contains('active')) {
+                    toggleMobileMenu();
+                }
+            });
         });
     }
 

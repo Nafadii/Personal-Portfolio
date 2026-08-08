@@ -2345,3 +2345,214 @@ input:checked + .slider .sun-icon {
   background-color: rgba(99, 102, 241, 0.1) !important;
   border-color: var(--color-primary) !important;
 }
+
+/* ==========================================
+   Responsive & Mobile Adjustments
+   ========================================== */
+
+@media (max-width: 991px) {
+  .nav-links {
+    position: absolute !important;
+    top: 75px !important; /* عشان تنزل تحت الناف بار مباشرة */
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    flex-direction: column;
+    padding: 24px;
+    box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.1);
+    gap: 16px !important;
+    display: none !important;
+    z-index: 1000;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .nav-links.active {
+    display: flex !important;
+  }
+
+  .dark .nav-links {
+    background-color: #0f172a !important;
+    border-top-color: #1e293b !important;
+  }
+
+  .hero-section .row {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-visual-element {
+    margin-bottom: 40px;
+  }
+
+  .hero-section .btns {
+    justify-content: center;
+  }
+
+  .frameworks-container {
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+
+  .tag-job {
+    margin: 0 auto 32px auto;
+  }
+
+  .right-bio {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .right-bio .d-flex.flex-wrap {
+    justify-content: center;
+  }
+
+  .what-service {
+    text-align: right;
+  }
+
+  .section-padding,
+  .section-Stat {
+    padding: 60px 0;
+  }
+  .header {
+    margin-top: 40px;
+    margin-bottom: 30px;
+  }
+
+  .my-name {
+    font-size: 48px;
+    padding-bottom: 16px;
+  }
+  .header h1,
+  .main-title {
+    font-size: 36px;
+  }
+  .stat-number {
+    font-size: 36px;
+  }
+
+  /* 6. الفوتر */
+  .main-footer .text-start {
+    text-align: center !important;
+    margin-top: 16px;
+  }
+  .cv-download-card {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .my-name {
+    font-size: 38px;
+  }
+  .header h1,
+  .main-title {
+    font-size: 28px;
+  }
+  .right-bio h3 {
+    font-size: 24px;
+  }
+
+  .hero-section .btns {
+    flex-direction: column;
+    width: 100%;
+  }
+  .first-btn,
+  .sec-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .profile-image {
+    width: 200px;
+    height: 200px;
+  }
+  .ring-outer {
+    width: 280px;
+    height: 280px;
+  }
+  .ring-inner {
+    width: 230px;
+    height: 230px;
+  }
+  .floating-badge {
+    font-size: 1.2rem;
+    padding: 0.5rem;
+  }
+
+  .quick-stats {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .social-links-grid {
+    flex-wrap: wrap;
+  }
+
+  .portfolio-filters .filter-btn {
+    width: 100%;
+    margin: 0 0 10px 0;
+  }
+
+  .cta-banner-inner {
+    padding: 32px 16px;
+  }
+  .cta-btn-outline,
+  .cta-btn-solid {
+    width: 100%;
+    text-align: center;
+  }
+}
+/* ==========================================
+                (Z-Index Fixes)
+   ========================================== */
+.settings-toggle-btn {
+  z-index: 9998 !important;
+}
+.settings-overlay {
+  z-index: 9999 !important;
+}
+.settings-sidebar {
+  z-index: 10000 !important;
+}
+
+/* ==========================================
+   Horizontal Scroll Fix
+   ========================================== */
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.hero-section {
+  overflow: hidden;
+  position: relative;
+}
+
+/* ==========================================
+   Settings Overlay & Z-Index Fixes
+   ========================================== */
+.settings-toggle-btn {
+  z-index: 9998 !important;
+}
+
+.settings-overlay {
+  z-index: 9999 !important;
+}
+
+.settings-sidebar {
+  z-index: 10000 !important;
+}
+
+@media (max-width: 767px) {
+  .settings-sidebar {
+    width: 280px;
+    right: -280px;
+  }
+
+  .settings-toggle-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
